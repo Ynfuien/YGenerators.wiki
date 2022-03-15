@@ -1,1 +1,1 @@
-Welcome to the YGenerators wiki!
+Only thing you can find in this wiki is [list of placeholders](https://github.com/Ynfuien/YGenerators/wiki/Placeholders)
