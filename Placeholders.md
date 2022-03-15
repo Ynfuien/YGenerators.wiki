@@ -1,4 +1,3 @@
-# Placeholders
 List of all placeholders you can use via PlaceholderAPI
 
 ### Generator's placeholders
