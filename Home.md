@@ -1,1 +1,6 @@
-Only thing you can find in this wiki is [list of placeholders](https://github.com/Ynfuien/YGenerators/wiki/Placeholders)
+## Content:
+
+1. [Configuration](https://github.com/Ynfuien/YGenerators/wiki/1.-Configuration)
+2. [Permissions](https://github.com/Ynfuien/YGenerators/wiki/2.-Permissions)
+3. [Placeholders](https://github.com/Ynfuien/YGenerators/wiki/3.-Placeholders)
+4. [Developer API](https://github.com/Ynfuien/YGenerators/wiki/4.-Developer-API)
